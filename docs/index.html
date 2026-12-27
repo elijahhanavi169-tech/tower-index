@@ -25507,4 +25507,5 @@ document.querySelectorAll('.row').forEach(r=>{
   bar.append(share,copy);r.querySelector('pre').before(bar);
 });
 if(location.hash){const t=document.querySelector(location.hash);if(t){t.open=true;t.scrollIntoView();}}
-</script></body></html>
+</script><script>fetch('https://threshing-floor-scribes-desk.onrender.com/api/visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'tower-index'+location.hash,referrer:document.referrer||'direct'})}).catch(()=>{});</script>
+</body></html>
