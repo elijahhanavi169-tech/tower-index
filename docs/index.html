@@ -25386,7 +25386,7 @@ The festival fence collapses under the apostles&#x27; own ruling. The feasts sto
 
 🔍 Assessment
 
-A modern letter signed &quot;Says The Lord&quot; stands measured by the Book it claims to speak for. The Lord&#x27;s actual words on traditions run the other direction: He condemned traditions that make the word of God of none effect (Mark 7:13), never glad tidings honored unto Him, because he that regardeth the day regardeth it unto the Lord (Romans 14:6). The faith stands once delivered unto the saints (Jude 1:3), and anything significant or needed stands written in the Bible already. A twentieth-century volume adding new first-person decrees against the Saviour&#x27;s birth celebration carries no authority past the page it contradicts.
+A modern letter signed &quot;Says The Lord&quot; stands measured by the Book it claims to speak for. The Lord&#x27;s actual words on traditions run the other direction: He condemned traditions that make the word of God of none effect (Mark 7:13), never glad tidings honored unto Him, because he that regardeth the day regardeth it unto the Lord (Romans 14:6). The faith stands once delivered unto the saints (Jude 1:3), and anything significant or needed stands written in the Bible already. A twenty-first-century volume adding new first-person decrees against the Saviour&#x27;s birth celebration carries no authority past the page it contradicts.
 
 The birth itself stands announced by heaven, not invented by tradition: &quot;I bring you good tidings of great joy, which shall be to all people&quot; (Luke 2:10), and the Saviour born in the city of David is Christ the Lord (Luke 2:11). Paul&#x27;s writings already cover every base of every lie against the revelation of Jesus Christ, and the apostle settled the day question plainly: let no man judge you in respect of an holyday (Colossians 2:16). A letter calling the celebration filthy judges exactly where the apostle forbade judgment.
 
@@ -25488,7 +25488,23 @@ The apostles settled the observance question at Jerusalem and in writing. The fe
 
 📄 John 1:29 — &quot;The next day John seeth Jesus coming unto him, and saith, Behold the Lamb of God, which taketh away the sin of the world.&quot;</pre></details>
 <p class="sub" style="margin-top:24px">Ministry first. Technology in service of the message. — E. the Prophet</p>
-</div><script>
+</div><style>.tools{display:flex;gap:8px;margin:8px 0}.tools button{background:#1a1a1a;color:#d4af37;border:1px solid #d4af37;border-radius:6px;padding:6px 14px;font-size:14px;cursor:pointer}</style>
+<script>
 function f(){const q=document.getElementById('q').value.toLowerCase();
 document.querySelectorAll('.row').forEach(r=>r.style.display=r.dataset.s.includes(q)?'':'none');}
+document.querySelectorAll('.row').forEach(r=>{
+  const num=r.querySelector('.num').textContent.replace('#','').trim();
+  r.id='tower-'+num;
+  const bar=document.createElement('div');bar.className='tools';
+  const title=r.querySelector('summary').textContent.trim();
+  const share=document.createElement('button');share.textContent='Share this assessment';
+  share.onclick=async e=>{e.preventDefault();const url=location.origin+location.pathname+'#tower-'+num;
+    if(navigator.share){try{await navigator.share({title:title,url:url});}catch(_){}}
+    else{await navigator.clipboard.writeText(url);share.textContent='Link copied';setTimeout(()=>share.textContent='Share this assessment',2000);}};
+  const copy=document.createElement('button');copy.textContent='Copy assessment text';
+  copy.onclick=async e=>{e.preventDefault();await navigator.clipboard.writeText(r.querySelector('pre').textContent.trim());
+    copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy assessment text',2000);};
+  bar.append(share,copy);r.querySelector('pre').before(bar);
+});
+if(location.hash){const t=document.querySelector(location.hash);if(t){t.open=true;t.scrollIntoView();}}
 </script></body></html>
