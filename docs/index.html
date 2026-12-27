@@ -9,7 +9,7 @@ input{width:100%;background:#171310;color:#e8dcc0;border:1px solid #d4af3788;bor
 .num{color:#d4af37;font-weight:bold} .tags{color:#a5936d;font-size:.82rem} .date{color:#a5936d;font-size:.82rem}
 pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:1.6;background:#171310;border:1px solid #d4af3733;border-radius:8px;padding:16px}
 a{color:#d4af37}
-</style></head><body><div class="wrap">
+</style><link rel="manifest" href="manifest.json"><meta name="theme-color" content="#0d0b08"><link rel="apple-touch-icon" href="icon-512.png"></head><body><div class="wrap">
 <h1>🌾 The Prophet of the Earth — Tower Index</h1>
 <p class="sub">968 scripture-based doctrine assessments, forged on the digital threshing floor. Tap a tower to read the full assessment. “Thy word is truth.” — John 17:17</p>
 <p class="sub">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p>
@@ -25508,4 +25508,9 @@ document.querySelectorAll('.row').forEach(r=>{
 });
 if(location.hash){const t=document.querySelector(location.hash);if(t){t.open=true;t.scrollIntoView();}}
 </script><script>fetch('https://threshing-floor-scribes-desk.onrender.com/api/visit',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({page:'tower-index'+location.hash,referrer:document.referrer||'direct'})}).catch(()=>{});</script>
+<script>if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js');
+let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;
+const b=document.createElement('button');b.textContent='Install the Tower Index app';
+b.style.cssText='position:fixed;bottom:16px;right:16px;background:#d4af37;color:#0d0b08;border:none;border-radius:8px;padding:12px 18px;font-size:15px;font-weight:bold;z-index:99';
+b.onclick=()=>{dp.prompt();b.remove();};document.body.append(b);});</script>
 </body></html>
