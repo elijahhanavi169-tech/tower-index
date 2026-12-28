@@ -2,18 +2,61 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>The Prophet of the Earth — Tower Index</title>
 <style>
-body{background:#0d0b08;color:#e8dcc0;font-family:Georgia,serif;margin:0;padding:24px}
-.wrap{max-width:900px;margin:auto} h1{color:#d4af37} .sub{color:#a5936d}
-input{width:100%;background:#171310;color:#e8dcc0;border:1px solid #d4af3788;border-radius:6px;padding:10px;box-sizing:border-box;margin:16px 0}
-.row{padding:10px 12px;border-bottom:1px solid #2a2318} summary{cursor:pointer}
-.num{color:#d4af37;font-weight:bold} .tags{color:#a5936d;font-size:.82rem} .date{color:#a5936d;font-size:.82rem}
-pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:1.6;background:#171310;border:1px solid #d4af3733;border-radius:8px;padding:16px}
-a{color:#d4af37}
-</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0d0b08"><link rel="apple-touch-icon" href="icon-512.png"></head><body><div class="wrap">
-<h1>🌾 The Prophet of the Earth — Tower Index</h1>
-<p class="sub">991 scripture-based doctrine assessments, forged on the digital threshing floor. Tap a tower to read the full assessment. “Thy word is truth.” — John 17:17</p>
-<p class="sub">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p>
-<input id="q" placeholder="Search towers, doctrines, tags…" oninput="f()">
+body{background:#0b0b10;color:#e8e2d4;font-family:Georgia,'Times New Roman',serif;margin:0;padding:24px}
+.wrap{max-width:900px;margin:auto}
+.face{max-width:760px;margin:0 auto;padding:36px 10px 10px;text-align:center}
+.kicker{letter-spacing:.35em;font-size:11px;color:#c9a227;text-transform:uppercase}
+.face h1{font-size:42px;line-height:1.12;margin:14px 0 6px;color:#f4ecd8;font-weight:normal}
+.face h1 .gold{color:#c9a227}
+.sub{font-style:italic;color:#b9b09a;font-size:17px;margin-bottom:26px}
+.rule{width:120px;height:1px;background:#c9a227;margin:0 auto 26px;opacity:.7}
+.invite{font-size:17px;line-height:1.65;color:#ddd5c0;max-width:600px;margin:0 auto 30px}
+.invite b{color:#f4ecd8}
+.stats{display:flex;justify-content:center;gap:44px;margin-bottom:34px;flex-wrap:wrap}
+.stat .n{font-size:32px;color:#c9a227}
+.stat .l{font-size:11px;letter-spacing:.22em;text-transform:uppercase;color:#9a927c;margin-top:4px}
+.cats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:640px;margin:0 auto 30px}
+.cat{border:1px solid #3a3527;border-radius:999px;padding:9px 18px;font-size:14px;color:#ddd5c0;background:#111118;cursor:pointer;font-family:inherit}
+.cat:hover{border-color:#c9a227;color:#f4ecd8}
+.searchrow{display:flex;gap:10px;max-width:640px;margin:0 auto 8px}
+input{flex:1;background:#14141c;color:#e8e2d4;border:1px solid #3a3527;border-radius:8px;padding:15px 18px;box-sizing:border-box;font-size:16px;font-family:inherit}
+input::placeholder{color:#7d7663}
+.mic{background:#c9a227;border:none;border-radius:8px;width:58px;font-size:22px;cursor:pointer;color:#141005}
+.hint{font-size:13px;color:#8a8271;margin-bottom:26px}
+.desk{font-size:14px;color:#9a927c;margin-bottom:8px}
+a{color:#c9a227}
+.row{padding:10px 12px;border-bottom:1px solid #26241d} summary{cursor:pointer}
+.num{color:#c9a227;font-weight:bold} .tags{color:#9a927c;font-size:.82rem} .date{color:#9a927c;font-size:.82rem}
+pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:1.6;background:#14141c;border:1px solid #3a352766;border-radius:8px;padding:16px}
+.foot{border-top:1px solid #26241d;padding:26px 10px 10px;text-align:center;font-size:14px;color:#9a927c;line-height:1.7;margin-top:40px}
+.foot .src{color:#c9a227;letter-spacing:.18em;text-transform:uppercase;font-size:11px}
+</style><link rel="manifest" href="manifest.webmanifest"><meta name="theme-color" content="#0b0b10"><link rel="apple-touch-icon" href="icon-512.png"></head><body><div class="wrap">
+<div class="face">
+<div class="kicker">The Prophet of the Earth</div>
+<h1>The Threshing Floor<br><span class="gold">Tower Index</span></h1>
+<div class="sub">For apologetics in debates — used against polemics</div>
+<div class="rule"></div>
+<p class="invite">Over a thousand false doctrines already assessed, exposed, and answered from Scripture — researched, written, and standing ready. <b>Mid-debate, you don't have time to do the research. It's already done.</b> Find the tower, read the exposure, speak the Scripture, and come into agreement with the truth.</p>
+<div class="stats">
+<div class="stat"><div class="n">991</div><div class="l">Towers standing</div></div>
+<div class="stat"><div class="n">4</div><div class="l">Scriptural Pillars each</div></div>
+<div class="stat"><div class="n">KJV</div><div class="l">Letter-perfect</div></div>
+</div>
+<div class="cats">
+<button class="cat" onclick="cat('godhead')">The Godhead</button>
+<button class="cat" onclick="cat('sacred name')">Sacred Names</button>
+<button class="cat" onclick="cat('torah')">Torah &amp; Law</button>
+<button class="cat" onclick="cat('paul')">Paul</button>
+<button class="cat" onclick="cat('singer')">Counter-Missionary</button>
+<button class="cat" onclick="cat('israelite')">Hebrew Israelites</button>
+<button class="cat" onclick="cat('jehovah')">Jehovah's Witnesses</button>
+<button class="cat" onclick="cat('mormon')">Mormonism</button>
+<button class="cat" onclick="cat('islam')">Islam</button>
+<button class="cat" onclick="cat('baptism')">Baptism</button>
+<button class="cat" onclick="cat('prophecy')">Prophecy</button>
+</div>
+<div class="searchrow">
+<input id="q" placeholder="Who are you debating? What did they bring up?" oninput="f()"><button class="mic" title="Speak it" onclick="voice()">&#127908;</button></div><div class="hint">Type it — or tap the microphone and just say it. The matching tower surfaces.</div><p class="desk">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p></div>
 <details class="row" data-s="rabbinic eschatology without the messiah, armilus mythology, and the perpetual postponement of redemption rabbinical judaism"><summary><span class="num">#1</span> Rabbinic Eschatology Without the Messiah, Armilus Mythology, and the Perpetual Postponement of Redemption <span class="tags">Rabbinical Judaism</span> <span class="date">2026-10-06</span></summary><pre>In my transparent journal as the Prophet of the Earth,
 
 conducting an assessment of Rabbi Yaron Reuven&#x27;s post promoting his 10th annual Hoshanah Rabbah all-nighter shiur, &quot;ARMILUS Vs. MASHIACH&quot; — a presentation of the rabbinic end-times narrative in which Armilus, the anti-messiah of medieval Jewish apocalyptic literature, rises against a Mashiach who is still expected, still future, still not yet come.
@@ -26004,4 +26047,22 @@ let dp;addEventListener('beforeinstallprompt',e=>{e.preventDefault();dp=e;
 const b=document.createElement('button');b.textContent='Install the Tower Index app';
 b.style.cssText='position:fixed;bottom:16px;right:16px;background:#d4af37;color:#0d0b08;border:none;border-radius:8px;padding:12px 18px;font-size:15px;font-weight:bold;z-index:99';
 b.onclick=()=>{dp.prompt();b.remove();};document.body.append(b);});</script>
+<div class="foot">
+<div class="src">The Source</div>
+<p>Assessments by Elijah Rain, Prophet of the Earth.<br>At the end of the day: the Bible and apostolic doctrine.<br><i>"For the testimony of Jesus is the spirit of prophecy." — Revelation 19:10</i></p>
+</div>
+<script>
+function cat(q){var i=document.getElementById('q');i.value=q;f();i.scrollIntoView({behavior:'smooth',block:'center'});}
+function voice(){
+  var SR=window.SpeechRecognition||window.webkitSpeechRecognition;
+  var i=document.getElementById('q');
+  if(!SR){i.placeholder='Voice search needs Chrome — type it here';i.focus();return;}
+  var r=new SR();r.lang='en-US';r.interimResults=false;
+  i.placeholder='Listening… say who or what they brought up';
+  r.onresult=function(e){i.value=e.results[0][0].transcript;f();};
+  r.onend=function(){i.placeholder='Who are you debating? What did they bring up?';};
+  r.onerror=function(){i.placeholder='Who are you debating? What did they bring up?';};
+  r.start();
+}
+</script>
 </body></html>
