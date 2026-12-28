@@ -56,7 +56,7 @@ pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:
 <button class="cat" onclick="cat('prophecy')">Prophecy</button>
 </div>
 <div class="searchrow">
-<input id="q" placeholder="Who are you debating? What did they bring up?" oninput="f()"><button class="mic" title="Speak it" onclick="voice()">&#127908;</button></div><div class="hint">Type it — or tap the microphone and just say it. The matching tower surfaces.</div><p class="desk">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p></div>
+<input id="q" placeholder="Who are you preaching to / debating? What did they bring up?" oninput="f()"><button class="mic" title="Speak it" onclick="voice()">&#127908;</button></div><div class="hint">Type it — or tap the microphone and just say it. The matching tower surfaces.</div><p class="desk">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p></div>
 <details class="row" data-s="rabbinic eschatology without the messiah, armilus mythology, and the perpetual postponement of redemption rabbinical judaism"><summary><span class="num">#1</span> Rabbinic Eschatology Without the Messiah, Armilus Mythology, and the Perpetual Postponement of Redemption <span class="tags">Rabbinical Judaism</span> <span class="date">2026-10-06</span></summary><pre>In my transparent journal as the Prophet of the Earth,
 
 conducting an assessment of Rabbi Yaron Reuven&#x27;s post promoting his 10th annual Hoshanah Rabbah all-nighter shiur, &quot;ARMILUS Vs. MASHIACH&quot; — a presentation of the rabbinic end-times narrative in which Armilus, the anti-messiah of medieval Jewish apocalyptic literature, rises against a Mashiach who is still expected, still future, still not yet come.
@@ -26060,8 +26060,8 @@ function voice(){
   var r=new SR();r.lang='en-US';r.interimResults=false;
   i.placeholder='Listening… say who or what they brought up';
   r.onresult=function(e){i.value=e.results[0][0].transcript;f();};
-  r.onend=function(){i.placeholder='Who are you debating? What did they bring up?';};
-  r.onerror=function(){i.placeholder='Who are you debating? What did they bring up?';};
+  r.onend=function(){i.placeholder='Who are you preaching to / debating? What did they bring up?';};
+  r.onerror=function(){i.placeholder='Who are you preaching to / debating? What did they bring up?';};
   r.start();
 }
 </script>
