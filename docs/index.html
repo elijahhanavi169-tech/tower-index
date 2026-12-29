@@ -22,6 +22,9 @@ body{background:#0b0b10;color:#e8e2d4;font-family:Georgia,'Times New Roman',seri
 .cats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;max-width:640px;margin:0 auto 30px}
 .cat{border:1px solid #3a3527;border-radius:999px;padding:9px 18px;font-size:14px;color:#ddd5c0;background:#111118;cursor:pointer;font-family:inherit}
 .cat:hover{border-color:#c9a227;color:#f4ecd8}
+.subcats{display:none;flex-wrap:wrap;gap:10px;justify-content:center;max-width:640px;margin:-16px auto 30px}
+.subcats.open{display:flex}
+.subcat{border:1px solid #57491f;border-radius:999px;padding:8px 16px;font-size:13px;color:#c9a227;background:#141005;cursor:pointer;font-family:inherit}
 .searchrow{display:flex;gap:10px;max-width:640px;margin:0 auto 8px}
 input{flex:1;background:#14141c;color:#e8e2d4;border:1px solid #3a3527;border-radius:8px;padding:15px 18px;box-sizing:border-box;font-size:16px;font-family:inherit}
 input::placeholder{color:#7d7663}
@@ -54,10 +57,7 @@ pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:
 <button class="cat" onclick="cat('torah')">Torah &amp; Law</button>
 <button class="cat" onclick="cat('paul')">Paul</button>
 <button class="cat" onclick="cat('singer')">Counter-Missionary</button>
-<button class="cat" onclick="cat('israelite')">Hebrew Israelites</button>
-<button class="cat" onclick="cat('isupk')">ISUPK (Hebrew Israelites)</button>
-<button class="cat" onclick="cat('iuic')">IUIC (Hebrew Israelites)</button>
-<button class="cat" onclick="cat('onewest')">1West (Hebrew Israelites)</button>
+<button class="cat" onclick="cat('israelite');document.getElementById('sub-israelite').classList.toggle('open')">Hebrew Israelites</button>
 <button class="cat" onclick="cat('jehovah')">Jehovah's Witnesses</button>
 <button class="cat" onclick="cat('mormon')">Mormonism</button>
 <button class="cat" onclick="cat('islam')">Islam</button>
@@ -66,6 +66,11 @@ pre{white-space:pre-wrap;font-family:Georgia,serif;font-size:.92rem;line-height:
 <button class="cat" onclick="cat('bloodline')">Bloodlines</button>
 <button class="cat" onclick="cat('letter j')">The Letter J</button>
 <button class="cat" onclick="cat('pronunciation')">Pronunciation</button>
+</div>
+<div class="subcats" id="sub-israelite">
+<button class="subcat" onclick="cat('isupk')">ISUPK (Hebrew Israelites)</button>
+<button class="subcat" onclick="cat('iuic')">IUIC (Hebrew Israelites)</button>
+<button class="subcat" onclick="cat('onewest')">1West (Hebrew Israelites)</button>
 </div>
 <div class="searchrow">
 <input id="q" placeholder="Preaching to / debating?" oninput="f()"><button class="mic" title="Speak it" onclick="voice()">&#127908;</button></div><div class="hint">Type it — or tap the microphone and just say it. The matching tower surfaces.</div><p class="desk">Forge your own at the <a href="https://elijahhanavi169-tech.github.io/threshing-floor-scribes-desk/">Threshing Floor Scribe's Desk</a>.</p></div>
